@@ -1,0 +1,4 @@
+---Models in module 'account_netting'---
+---Fields in module 'account_netting'---
+---XML records in module 'account_netting'---
+---nothing has changed in this module--
