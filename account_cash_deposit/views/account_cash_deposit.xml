@@ -176,7 +176,7 @@
                 <filter name="done" string="Done" domain="[('state', '=', 'done')]" />
                 <separator />
                 <filter name="date" string="Date" date="date" />
-                <group string="Group By" name="groupby">
+                <group name="groupby">
                     <filter
                         name="date_groupby"
                         string="Date"
